@@ -1,0 +1,59 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(120deg, #4facfe, #00f2fe);
+    min-height: 100vh;
+}
+
+.container {
+    margin-top: 40px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 400px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.search {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    background: blue;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.modeBtn {
+    background: black;
+    margin-bottom: 10px;
+}
+
+.dark {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark input {
+    background: #333;
+    color: white;
+}
+
+.card {
+    margin-top: 10px;
+}

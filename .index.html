@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather Pro Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>🌦 Weather Pro Dashboard</h1>
+
+    <button onclick="toggleDarkMode()" class="modeBtn">🌙 Toggle Mode</button>
+
+    <div class="search">
+        <input type="text" id="cityInput" placeholder="Enter city">
+        <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div class="card" id="result">
+        <p>Enter city to see weather</p>
+    </div>
+
+    <canvas id="chart"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
